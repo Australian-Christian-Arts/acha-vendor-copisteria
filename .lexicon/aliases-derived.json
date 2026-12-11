@@ -1,0 +1,5 @@
+{
+ "decision": 4171,
+ "rule": "Names that live traffic, stored data or deployed bindings depend on keep their spelling. They are DERIVED aliases of the term shown, never renamed. A rename needs its own migration.",
+ "aliases": []
+}

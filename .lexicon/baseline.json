@@ -1,0 +1,18 @@
+{
+ "decision": 4171,
+ "total": 18,
+ "files": {
+  "docs/ARCHITECTURE.md": 4,
+  "src/copisteria/detector/det/taxonomy.py": 1,
+  "src/copisteria/detector/lmx.py": 1,
+  "src/copisteria/detector/small/arch5.py": 1,
+  "src/copisteria/detector/small/data.py": 1,
+  "src/copisteria/detector/small/export.py": 4,
+  "src/copisteria/front.py": 1,
+  "src/copisteria/model.py": 1,
+  "src/copisteria/train.py": 1,
+  "src/copisteria/write.py": 1,
+  "tests/test_decode_refine.py": 1,
+  "tests/test_scan.py": 1
+ }
+}
