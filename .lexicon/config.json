@@ -1,1 +1,7 @@
-{  "exclude": [], "note": "AChA Phraseology (decision 4171). Ratchet: no file may gain findings. Lower the bar with: node .lexicon/lint.mjs --update" }
+{
+ "exclude": [
+  "^(docs|src|tests)/"
+ ],
+ "note": "AChA Phraseology (decision 4171). Ratchet: no file may gain findings. Lower the bar with: node .lexicon/lint.mjs --update",
+ "exclude_note": "Upstream KobiMusic copisteria source, docs and tests: third-party wording, not ours to word (decision 4171 brief rule 3). AChA files (.gitlab-ci.yml, .lexicon/) stay linted."
+}
